@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arkea-arena": {
+      "command": "node",
+      "args": ["/absolute/path/to/arkea-mcp-server/build/index.js"]
+    }
+  }
+}

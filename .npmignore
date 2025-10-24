@@ -1,0 +1,29 @@
+# Source files (only ship compiled build/)
+src/
+tsconfig.json
+*.ts
+!*.d.ts
+
+# Development files
+.git/
+.github/
+.vscode/
+.claude/
+node_modules/
+*.log
+.DS_Store
+
+# Test and documentation (keep README, LICENSE, CHANGELOG)
+TEST_PLAN.md
+CONTRIBUTING.md
+QUICKSTART.md
+CLAUDE.md
+FIXES.md
+knowledge/
+.env.example
+.env
+claude-desktop-config.example.json
+
+# Build artifacts we don't need
+*.tsbuildinfo
+*.map
